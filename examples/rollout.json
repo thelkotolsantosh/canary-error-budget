@@ -1,0 +1,1 @@
+{"baseline":{"requests":2000,"errors":10},"candidate":{"requests":400,"errors":12},"budget_bps":100}
